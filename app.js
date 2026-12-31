@@ -113,14 +113,12 @@ if (strangerTiles) {
   strangerContainer.innerHTML =
     '<article class="stranger-promo">' +
       '<div class="stranger-promo-copy">' +
-        '<p class="project-type">JOGO WEB · JOGÁVEL NO NAVEGADOR</p>' +
+        '<p class="project-type">JOGO DE RITMO · WEB E ANDROID</p>' +
         "<h2 id=\"stranger-heading\">Stranger Tiles</h2>" +
         "<p>" + escapeHTML(strangerTiles.description) + "</p>" +
-        '<p class="stranger-status">Escolha uma faixa do jogo ou importe áudio do dispositivo. O app abre em uma subpágina desta prévia.</p>' +
       "</div>" +
       '<div class="stranger-promo-action project-actions">' +
-        linkMarkup(strangerTiles.gameUrl, strangerTiles.gameLabel, "project-action project-action--stranger", strangerTiles.name + " — " + strangerTiles.gameLabel) +
-        linkMarkup(strangerTiles.previewUrl, strangerTiles.previewLabel, "project-action project-action--stranger-secondary", strangerTiles.name + " — " + strangerTiles.previewLabel) +
+        linkMarkup(strangerTiles.previewUrl, strangerTiles.previewLabel, "project-action project-action--stranger", strangerTiles.name + " — " + strangerTiles.previewLabel) +
       "</div>" +
     "</article>";
 }

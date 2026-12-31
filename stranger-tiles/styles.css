@@ -127,6 +127,9 @@ h1, h2, h3, p { margin-top: 0; }
 }
 .topbar nav { display: flex; align-items: center; gap: clamp(14px, 3vw, 30px); }
 .topbar nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: #c5c5c5;
   font-family: var(--st-title);
   font-size: 9px;
@@ -135,8 +138,6 @@ h1, h2, h3, p { margin-top: 0; }
 }
 .topbar nav a:hover,
 .topbar nav .portfolio-link { color: var(--st-red); }
-.topbar nav .play-link { color: var(--st-red); }
-.topbar nav .play-link::after { margin-left: 5px; color: var(--st-white); content: "↗"; }
 
 .hero {
   position: relative;

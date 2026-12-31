@@ -4,8 +4,6 @@ window.projects = [
     name: "Stranger Tiles",
     description: "Jogo de ritmo para web, PWA e Android, com presets, importação de áudio local e retomada de músicas e charts salvos.",
     type: "JOGO DE RITMO · APP WEB",
-    gameUrl: "/stranger-tiles/play/",
-    gameLabel: "Jogar Stranger Tiles",
     previewUrl: "/stranger-tiles/",
     previewLabel: "Conhecer o projeto"
   },

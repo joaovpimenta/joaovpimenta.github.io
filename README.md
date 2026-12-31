@@ -24,11 +24,7 @@ Projetos sem site público aparecem numa seção própria. Só inclua projetos q
 
 ## Stranger Tiles
 
-[`stranger-tiles/index.html`](./stranger-tiles/index.html) apresenta o jogo. A subpágina [`stranger-tiles/play/index.html`](./stranger-tiles/play/index.html) abre a build web jogável em `stranger-tiles/game/`, com presets e importação de áudio local.
-
-O app também traz o catálogo oficial do YouTube Data API para buscar vídeos, canais e playlists e ouvi-los no player incorporado. A chave é informada pelo usuário e fica no armazenamento local do navegador; as partidas continuam usando um arquivo de áudio local.
-
-A build está integrada apenas à prévia local e não foi publicada no GitHub Pages. Ela veio do app mantido no repositório privado `joaovpimenta/Stranger-Tiles`; publicar este portfólio também tornaria o bundle do jogo acessível publicamente. As fontes Press Start 2P e VT323 do app ficam em [`stranger-tiles/fonts`](./stranger-tiles/fonts).
+A [página do projeto](./stranger-tiles/index.html) apresenta os recursos e a interface do jogo. O código e a versão jogável ficam no repositório privado do aplicativo. Mantenha o portfólio restrito à apresentação estática.
 
 ## Foto de perfil
 
