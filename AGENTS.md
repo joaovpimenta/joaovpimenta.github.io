@@ -19,3 +19,9 @@ Repositório da página pessoal / portfólio no GitHub Pages (`joaovpimenta.gith
   - Proporção correta de ícones e imagens (`naturalWidth / naturalHeight` compatível com o box renderizado — sem achatamento/distorção).
   - Sem legendas/badges sobrepondo ícones, boa hierarquia acima da dobra no mobile e alvos de toque confortáveis (`>= 44px`).
 - Ao trabalhar em uma worktree (ex.: `docs/describe-github-page`), confira `git worktree list` antes de criar outra frente paralela para não divergir da versão mais recente do portfólio.
+
+## Catálogo e alcance da publicação
+
+A home usa `index.html`, `projects.js` e `app.js`. Os links da vitrine podem levar ao projeto publicado, ao repositório ou a uma página local como `stranger-tiles/index.html`. Confira o destino de cada ação alterada e a volta para a home.
+
+Uma mudança no cartão afeta a vitrine. Trocar arquivos de uma página de projeto também afeta quem abre o endereço diretamente. Ao reverter, confira as duas entradas na versão que o Pages está servindo.
